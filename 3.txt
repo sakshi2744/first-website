@@ -1,2 +1,3 @@
 hi i am 3.txt
 bye
+nice
